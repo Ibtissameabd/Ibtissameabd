@@ -1,145 +1,171 @@
-# Hi, I'm Ibtissame 👋
+<div align="center">
 
-**5th-year Engineering Student · Embedded Systems, IoT & Robotics**
-ENSA Oujda (GSEIR) · Oujda, Morocco
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e20,55:f45b69,100:ff8095&height=200&section=header&text=Ibtissame%20Abdoussi&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Embedded%20Systems%20%7C%20IoT%20%7C%20Robotics&descSize=18&descAlignY=60" width="100%" alt="Ibtissame Abdoussi"/>
 
-I work from requirements to tested results: I design, test, measure and fix. My experience covers condition-based maintenance and industrial IoT at **OCP Group**, robotics under **ROS / ROS2**, and mechatronic design. I'm also interested in automotive embedded software (CAN, requirements, verification & validation) and embedded AI.
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=20&pause=1500&color=FF8095&center=true&vCenter=true&width=640&lines=Looking+for+a+PFE+internship;Embedded+Systems+%C2%B7+IoT+%C2%B7+Robotics;Starting+February+2027+%C2%B7+Open+to+relocation" alt="Typing animation"/>
 
-📌 **Looking for a 5-month end-of-studies internship (PFE) starting February 2027**, open to relocation, in embedded systems, robotics, IoT, or automotive embedded software / V&V.
+<br/>
 
-🌐 **Portfolio:** https://ibtissameabd.github.io/ibtissame-portfolio/
-💼 **LinkedIn:** https://www.linkedin.com/in/ibtissame-abdoussi-6b39a331b
-✉️ **Email:** ibtissam.abdoussi.23@ump.ac.ma
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-IBTISSAME%20ABDOUSSI-1e1e20?style=for-the-badge&logo=linkedin&logoColor=ff8095&labelColor=f45b69)](https://www.linkedin.com/in/ibtissame-abdoussi-6b39a331b)
+[![ENSA](https://img.shields.io/badge/ENSA%20OUJDA-GSEIR-1e1e20?style=for-the-badge&labelColor=f45b69)](https://ibtissameabd.github.io/ibtissame-portfolio/)
+[![PFE](https://img.shields.io/badge/PFE-FEB%202027-1e1e20?style=for-the-badge&labelColor=f45b69)](#)
+[![Open to](https://img.shields.io/badge/OPEN%20TO-PFE%20INTERNSHIP-ff8095?style=for-the-badge&labelColor=1e1e20)](mailto:ibtissam.abdoussi.23@ump.ac.ma)
 
----
-
-## 🔧 Tech & tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![ROS](https://img.shields.io/badge/ROS%20%2F%20ROS2-22314E?style=flat&logo=ros&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32%20%2F%20ESP8266-E7352C?style=flat&logo=espressif&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat&logo=raspberrypi&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB%20%2F%20Simulink-0076A8?style=flat)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-
-| Area | Skills |
-|------|--------|
-| **Embedded systems** | C / C++, PIC16F / PIC18F, ESP32 / ESP8266, Raspberry Pi 4, CAN, UART, I2C, SPI |
-| **Robotics & control** | ROS1 / ROS2, OpenCV, cv_bridge, MATLAB / Simulink, PID, kinematics (Denavit–Hartenberg, IGM / DGM) |
-| **IoT & supervision** | MQTT, InfluxDB, Node-RED, REST API, TCP/IP, UDP, Wi-Fi |
-| **Mobile** | Android (Java, XML views) |
-| **Electronics & CAD** | Proteus, EasyEDA, Fusion 360, KiCad (basics) |
-| **Digital & low level** | VHDL, Verilog, Assembly |
-| **Industrial automation** | PLC, TIA Portal, Ladder, GRAFCET |
-| **Data & ML** | FFT, RMS, kurtosis, image processing, MLP, Isolation Forest |
-| **V&V** | Test planning, benchmarking (accuracy & latency), fail-safe design, root cause analysis |
+</div>
 
 ---
 
-## 🚀 Projects
+### 👩‍💻 About me
 
-### 1. 🚁 "Mission RC" Android app to pilot a DJI Tello drone
-`Academic project` · 11/2026 – present
+5th-year engineering student at **ENSA Oujda (GSEIR)**. I work from requirements to tested results: I design, test, measure and fix. I connect sensors and actuators to microcontrollers, write the firmware, and integrate everything into a working system, from industrial IoT dashboards to robot arms and drones.
 
-- Android application (Java, XML views) to pilot a DJI Tello drone over direct Wi-Fi: commands sent over UDP, H.264 video stream received
-- Control interface: joysticks (altitude, rotation, movement), takeoff / landing, telemetry (battery, signal, height, speed), photo capture and video recording, emergency stop
-
-**Stack:** Android · Java · XML · UDP · H.264 video · Wi-Fi · DJI Tello
-
-### 2. 🤖 "Watch" visual supervision robot inspired by R-Stepps
-`Academic project · Robotics & CAD` · 10/2026 – present
-
-4-wheel-drive mobile robot that streams live video to a remote station to supervise planting operations.
-- Requirements specification, system architecture and component selection
-- Full 3D modeling of the chassis and sensor mounts in **Fusion 360**
-- Validation plan and an automatic emergency stop if communication is lost
-
-**Stack:** Fusion 360 · Raspberry Pi · Camera streaming · Wi-Fi · Mobile robot 4WD · Fail-safe
-
-### 3. 👁️ Vision-based line-following robot under ROS
-`Academic project · Vision & ROS` · 09/2026 – present
-
-Mobile robot developed under **ROS** that follows a line using an RGB camera.
-- Image processing with **OpenCV** and **cv_bridge**, with proportional (P) control
-- Evaluation of maximum speed and of the influence of camera tilt angle
-
-**Stack:** ROS · Python · OpenCV · cv_bridge · Computer vision · Mobile robotics
-
-### 4. 🏆 Chronic disease diagnosis system using breath analysis
-`1st place · Miathon'03` · 04/2026 – 06/2026
-
-- Design of an embedded system for early diagnosis of chronic diseases
-- Analysis of gas biomarkers and data processing
-- ESP32-based system with a multi-gas sensor for gaseous biomarker acquisition, signal processing and analysis
-- Explored AI-based approaches for intelligent data analysis
-
-**Stack:** ESP32 · Embedded system · Multi-gas sensors · AI · Signal processing · Medical IoT
-
-### 5. 🦾 Modeling and control of a 6-axis robotic arm (DOFBOT Pi)
-`End-of-year project (PFA)` · 03/2026 – 07/2026
-
-- **ROS1** architecture and comparison of DGM / IGM models; evaluation of accuracy and computation time
-- Forward kinematics (**Denavit–Hartenberg**) and two inverse-kinematics solvers in Python on Raspberry Pi 4 (Ubuntu, ROS), driving the servos through the **Arm_Lib** library
-- Hybrid analytical solver: under 0.5 cm error in about 0.5–2 s
-- MLP solver trained on **300,000 synthetic samples**: under 1 cm error and about 10× faster
-- Verified the forward model against measured positions, then found and corrected a gripper-length projection error that caused over 30% position error above 60° wrist tilt
-
-**Stack:** ROS1 · Raspberry Pi 4 · Python · Machine Learning (MLP) · IGM / DGM · Denavit–Hartenberg · Arm_Lib · Ubuntu
-
-### 6. ❄️ Connected medical cold chain monitoring
-`Industrial IoT & Cloud` · 10/2025 – 01/2026
-
-Complete IoT solution for continuous temperature and humidity monitoring of refrigerated units in medical analysis laboratories. DHT11 / ESP8266 sensor node sending data to a Django REST API, with a real-time dashboard and automated alerts (Email, Telegram, WhatsApp).
-
-**Stack:** ESP8266 · DHT11 · Django REST · Cloud · Telegram API
-
-### 7. 🎛️ Optimization and control of dynamic systems with MATLAB / Simulink
-`Academic project · Control` · 04/2025 – 06/2025
-
-- Modeling, frequency analysis and design of PI, PD and PID controllers
-- Validation of stability and robustness
-
-**Stack:** MATLAB / Simulink · Control engineering · PID control
-
-### 8. 🔥 Early forest fire detection and remote alert system
-`Personal project · 🏆 1st prize, Best Prototype, IFMEREE 2025` · 11/2024 – 04/2025
-
-Complete embedded system combining computer vision and environmental sensors for early detection of fire outbreaks in forest areas. Real-time alert pipeline through a Flask web interface, with connected emergency management.
-
-**Stack:** Computer vision · IoT · Flask · Embedded C · Fire sensors · Real-time alerts
-
-### 9. 🏡 Autonomous smart eco-friendly house
-`IoT & Energy Efficiency` · 11/2024 – 03/2025
-
-Autonomous housing prototype with a motorized dual-axis solar tracker to maximize photovoltaic capture, an automated roof driven by weather conditions, and a rainwater collection circuit reused for automatic watering.
-
-**Stack:** IoT · Arduino · Dual-axis solar tracker · Energy management · Sensors & servomotors
+- 🎯 Looking for a **5-month PFE internship (starting February 2027)** in embedded systems, IoT, robotics, or automotive embedded software / V&V
+- 📍 Based in Oujda, Morocco, **open to relocation**
+- 🏆 **1st place at Miathon'03 (2026)** and **Best Prototype at IFMEREE 2025**
 
 ---
 
-## 🏭 Experience highlight: OCP Group (07/2026 – 09/2026)
+### 🛠️ Tech stack
 
-Condition-based maintenance & industrial IoT intern:
-- Criticality analysis of conveyors (FMECA logic, DMAIC, Ishikawa)
-- Sensor → DAQ → 4G gateway → server architecture with MQTT and REST API
-- Python simulation of 5 fault scenarios with FFT / RMS / kurtosis indicators and Isolation Forest anomaly detection
-- Flask web app "Production & Downtime" replacing manual Excel consolidation (dashboard, PDF/Excel reports, RBAC, audit log)
-- Contribution to a team digital twin project (AAS model, OPC UA interface)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,arduino,raspberrypi,linux,ubuntu,matlab,opencv,flask,django,androidstudio,git&perline=7" alt="Tech stack icons"/>
+
+</div>
+
+| Domain | Skills |
+|:--|:--|
+| 🧪 **Test & validation** | Test planning · benchmarking (accuracy & latency) · fail-safe design · root cause analysis |
+| 🔌 **Embedded** | ESP32 / ESP8266 · Arduino · Raspberry Pi 4 · PIC16F / PIC18F · C / C++ |
+| 📡 **Communication** | UART · I2C · SPI · CAN · MQTT · REST API · UDP · Wi-Fi |
+| 🤖 **Robotics & vision** | ROS1 / ROS2 · OpenCV · cv_bridge · forward / inverse kinematics (Denavit–Hartenberg) |
+| 🎛️ **Control & data** | MATLAB / Simulink · PID · FFT / RMS / kurtosis · MLP · Isolation Forest |
+| 🧰 **Tools** | Fusion 360 · Proteus · EasyEDA · VHDL / Verilog · Linux / Ubuntu · Git · Android (Java) |
+| 🏭 **Industrial automation** | PLC · TIA Portal · Ladder · GRAFCET |
 
 ---
 
-## 🤝 Clubs & activities
+### 💼 Experience
 
-- **Head of the Media Team**, GSEIR Club (2025 – 2026): organized robotics / IoT workshops, led a team, took part in competitions
-- **Educational Facilitator**, Maison des Sciences Orientale (2023 – 2026): science and technology workshops for children
-- **Active Member**, ENSAO Sports Club (2022 – present): organized sports events, including the 2024 inter-university tournament ceremony
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 🌍 Languages
+<b>OCP Group</b> · <sub>Youssoufia · 07/2026 – 09/2026</sub><br>
+<sub><i>Condition-Based Maintenance & Industrial IoT intern</i></sub><br><br>
+Criticality analysis of conveyors (FMECA logic, DMAIC). Designed a sensor → DAQ → 4G gateway → server chain (MQTT, REST). Simulated 5 fault scenarios in Python (FFT, RMS, kurtosis) and evaluated Isolation Forest for anomaly detection.<br><br>
+<sub><code>MQTT</code> <code>Python</code> <code>FFT</code> <code>Isolation Forest</code></sub>
 
-Arabic (native) · French (fluent) · English (B2) · Spanish (fluent)
+</td>
+<td width="50%" valign="top">
+
+<b>OCP Group</b> · <sub>Personal initiative</sub><br>
+<sub><i>"Production & Downtime" web app</i></sub><br><br>
+Replaced manual Excel consolidation with a Flask / SQLite web application: filterable dashboard, automatic daily production report (PDF / Excel), authentication, roles (RBAC), audit log and HTTPS. Also contributed to a team digital twin project (AAS model, OPC UA).<br><br>
+<sub><code>Flask</code> <code>SQLite</code> <code>Chart.js</code> <code>OPC UA</code></sub>
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🚀 Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<b>🚁 "Mission RC" Android app</b> <sub>· 11/2026 – present</sub><br>
+Android app (Java, XML views) to pilot a DJI Tello drone over direct Wi-Fi: UDP commands, H.264 video stream, joysticks, telemetry, photo / video capture and emergency stop.<br><br>
+<sub><code>Android</code> <code>Java</code> <code>UDP</code> <code>H.264</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+<b>🤖 "Watch" supervision robot</b> <sub>· 10/2026 – present</sub><br>
+4WD mobile robot streaming live video to a remote station. Requirements, architecture, 3D chassis in Fusion 360, automatic emergency stop on communication loss.<br><br>
+<sub><code>Fusion 360</code> <code>Raspberry Pi</code> <code>Wi-Fi</code></sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<b>👁️ Line-following robot (ROS)</b> <sub>· 09/2026 – present</sub><br>
+Camera-based line following under ROS with OpenCV, cv_bridge and proportional control. Evaluated max speed and the effect of camera tilt.<br><br>
+<sub><code>ROS</code> <code>Python</code> <code>OpenCV</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+<b>🏆 Breath-analysis diagnosis</b> <sub>· 04/2026 – 06/2026</sub><br>
+<i>1st place, Miathon'03.</i> ESP32 system with a multi-gas sensor to acquire gaseous biomarkers for early detection of chronic diseases, with signal processing and AI-based analysis.<br><br>
+<sub><code>ESP32</code> <code>Gas sensors</code> <code>AI</code></sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<b>🦾 6-axis arm DOFBOT Pi</b> <sub>· 03/2026 – 07/2026</sub><br>
+ROS1 architecture, Denavit–Hartenberg model and two IK solvers: hybrid analytical (&lt; 0.5 cm) and MLP trained on 300,000 samples (&lt; 1 cm, about 10× faster). Found and fixed a gripper-length projection error.<br><br>
+<sub><code>ROS1</code> <code>Python</code> <code>MLP</code> <code>Raspberry Pi 4</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+<b>❄️ Medical cold chain monitoring</b> <sub>· 10/2025 – 01/2026</sub><br>
+DHT11 / ESP8266 node sending temperature and humidity to a Django REST API, with a real-time dashboard and alerts by Email, Telegram and WhatsApp.<br><br>
+<sub><code>ESP8266</code> <code>Django REST</code> <code>Telegram API</code></sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<b>🎛️ Control with MATLAB / Simulink</b> <sub>· 04/2025 – 06/2025</sub><br>
+Modeling, frequency analysis and design of PI, PD and PID controllers, with stability and robustness validation.<br><br>
+<sub><code>MATLAB</code> <code>Simulink</code> <code>PID</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+<b>🔥 Forest fire detection</b> <sub>· 11/2024 – 04/2025</sub><br>
+<i>Best Prototype, IFMEREE 2025.</i> Computer vision + environmental sensors for early fire detection, with a real-time alert pipeline through a Flask web interface.<br><br>
+<sub><code>Computer vision</code> <code>IoT</code> <code>Flask</code></sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<b>🏡 Smart eco-friendly house</b> <sub>· 11/2024 – 03/2025</sub><br>
+Dual-axis solar tracker, weather-driven automated roof and a rainwater circuit reused for automatic watering.<br><br>
+<sub><code>Arduino</code> <code>IoT</code> <code>Servomotors</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+<b>🌐 More on my portfolio</b><br>
+Photos, demos and full descriptions of every project.<br><br>
+<a href="https://ibtissameabd.github.io/ibtissame-portfolio/">ibtissameabd.github.io/ibtissame-portfolio</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+### ✨ Beyond code
+
+- 🏆 **Miathon'03 (2026):** 1st place, breath-analysis diagnosis system
+- 🥇 **IFMEREE 2025:** Best Prototype, forest fire detection
+- 📸 **Head of the Media Team**, GSEIR Club (2025 – 2026): robotics / IoT workshops, team lead, competitions
+- 🔬 **Educational Facilitator**, Maison des Sciences Orientale (2023 – 2026): science workshops for children
+- 🏐 **ENSAO Sports Club** (2022 – present): organized events, including the 2024 inter-university tournament ceremony
+- 🌍 Arabic (native) · French (fluent) · English (B2) · Spanish (fluent)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8095,50:f45b69,100:1e1e20&height=100&section=footer" width="100%" alt=""/>

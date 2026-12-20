@@ -184,7 +184,7 @@ Photos, demos and full descriptions of every project.<br><br>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:f45b69,100:ff8095&height=46&section=header&text=%F0%9F%97%BA%EF%B8%8F%20My%20journey&fontSize=22&fontColor=ffffff" width="100%" alt="My journey"/>
 
 ```mermaid
-%%{init: {'theme':'dark','themeVariables':{'textColor':'#ffffff','titleColor':'#ffffff','lineColor':'#ffffff','primaryTextColor':'#ffffff','cScale0':'#ff8095','cScale1':'#f45b69','cScale2':'#ff8095','cScaleLabel0':'#1e1e20','cScaleLabel1':'#ffffff','cScaleLabel2':'#1e1e20'}}}%%
+%%{init: {'theme':'dark','themeVariables':{'cScale0':'#ff8095','cScale1':'#f45b69','cScale2':'#ff8095','cScale3':'#f45b69','cScaleLabel0':'#1e1e20','cScaleLabel1':'#ffffff','cScaleLabel2':'#1e1e20','cScaleLabel3':'#ffffff'},'themeCSS':'.titleText{fill:#ffffff !important} line{stroke:#ffffff !important} marker path{fill:#ffffff !important}'}}%%
 timeline
     title From first prototypes to autonomous robots
     2024 – 2025 : Smart eco-friendly house : Forest fire detection (Best Prototype, IFMEREE) : MATLAB / Simulink control
